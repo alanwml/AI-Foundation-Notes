@@ -38,3 +38,10 @@ AI = Artificial Intelligence
 9. Prompt Engineering
 10. Fine Tuning
 11. Automation & AI Workflows
+
+## LLMs
+[Intro to LLM](https://github.com/l-newbould/intro-to-llms-365) 
+1. What are LLMs?
+2. What can they do?
+3. How does it work?
+
