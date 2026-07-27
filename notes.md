@@ -45,3 +45,25 @@ AI = Artificial Intelligence
 2. What can they do?
 3. How does it work?
 
+### What are LLMs?
+Treat it as a machine that has great general knowledge. It can talk to you about what it knows and you can ask questions or give it LANGUAGE BASED tasks to do.
+
+#### What are Language Based Tasks?
+| **Task** | **Language-based?** |
+|----------|----------|
+| Summarize a meeting transcript | ✅ Yes |
+| Translate English to Japanese | ✅ Yes |
+| Write Python code from a description | ✅ Yes |
+| Identify emotions in a review | ✅ Yes |
+| Calculate complex mathematical problems | ❌ Primary a Mathematical Task |
+| Detect objects in an image | ❌ Primary a Vision task |
+
+### Main features of LLMs
+1. LLMs are larger compared to other models: 
+   - LLMs have more parameters (billions) than other models (millions).
+   - LLMs are trained on more data than other models.
+   - LLMs are trained for longer than other models.
+
+2. General Purpose: LLMs are general-purpose models that can be used for a wide range of tasks.
+   
+3. Ability to be pre-trained and fine-tuned: LLMs can be pre-trained on a large amount of text and then fine-tuned for specific tasks.
