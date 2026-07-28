@@ -67,3 +67,32 @@ Treat it as a machine that has great general knowledge. It can talk to you about
 2. General Purpose: LLMs are general-purpose models that can be used for a wide range of tasks.
    
 3. Ability to be pre-trained and fine-tuned: LLMs can be pre-trained on a large amount of text and then fine-tuned for specific tasks.
+
+### How large is an LLM?
+Size of LLMs : Measured by number of parameters.
+- Parameters are tiny bits of information that help the model understand and generate language.
+- The more parameters a model has, the better it can understand and generate language.
+- Usually LLMs contains Millions to Billions to Trillions of parameters.
+
+LLMs are trained on MASSIVE amounts of `TEXT` data, this includes:
+1. Books
+2. Websites
+3. Wikipedia
+4. Conversations
+5. Scientific papers
+
+LLMs use these data to learn patterns, grammar and vocabulary of human language.
+
+### General Purpose LLMs
+General Purpose means:
+1. The Model has been trained on a wide variety of text data from the Internet.
+2. Designed to understand and generate human language in a broad and versatile manner.
+3. Multi-talented language tool that can assist with many different jobs.
+
+> Gives a general understanding of knowledge. (Can be fine-tuned for specific tasks later.)
+
+### Pre-training and Fine-tuning
+#### Pre-training phase:
+- The model is exposed to a large amount of text data from the internet.
+- The model will learn the basic patterns, grammar etc. Just General Knowledge basically.
+- 
