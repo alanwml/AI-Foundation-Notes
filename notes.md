@@ -95,4 +95,28 @@ General Purpose means:
 #### Pre-training phase:
 - The model is exposed to a large amount of text data from the internet.
 - The model will learn the basic patterns, grammar etc. Just General Knowledge basically.
-- 
+
+#### Fine-tuning phase:
+- The model is trained on a smaller, more specialised dataset related to a specific task.
+- ❗Sometimes LLMs have been pre-trained so much that they can often do well on any tasks with specific data.
+- Some Fine-tuning methods include:
+   > **Few-shot** : Where we use minimal data to train a model. (Giving a few examples or data.)
+
+   > **Zero-shot** : Where the model can recognize things that it has not been explicity trained on. (No examples or data given.)
+
+### What can LLMs be used for?
+1 LLM model can be used for a variety of tasks, including:
+
+| Task                        | What it can do |
+|-----------------------------|-----------------------|
+| **Content Creation**        | Write articles, blog posts, and stories. |
+| **Translation**             | Translate text from one language to another, often in real time. |
+| **Answering Questions**     | Answer questions on many topics, from history to math. |
+| **Chatbots**                | Power chatbots and virtual assistants that handle common queries and basic tasks. |
+| **Sentiment Analysis**      | Analyze text to detect whether it is positive, negative, or neutral. |
+| **Summarization**           | Turn long articles or documents into concise summaries. |
+| **Content Recommendations** | Suggest movies, books, articles, or products based on user preferences and past interactions. |
+| **Generating Code**         | Generate code snippets, help with debugging, and explain complex programming concepts. |
+| **Medical Diagnosis**       | Assist doctors by analyzing medical records, suggesting possible diagnoses, and keeping up with medical research. |
+| **Legal Document Review**   | Review documents, contracts, and case histories to identify relevant information and provide quick summaries. |
+| **Personalized Marketing**  | Create personalized marketing campaigns and recommend products or services. |
